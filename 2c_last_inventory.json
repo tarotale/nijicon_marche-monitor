@@ -17418,7 +17418,7 @@
   "2c_obayashiyuik_188421": {
     "name": "尾林結花",
     "title": "【尾林結花】ボイスマルシェ",
-    "stock": 2,
+    "stock": 0,
     "limit": 20,
     "start": "2026-12-12 21:30",
     "creator_id": "2c_obayashiyuik"
@@ -17426,7 +17426,7 @@
   "2c_aoyamauta_188422": {
     "name": "青山詩",
     "title": "【青山詩】ワンマンありがとうマルシェ",
-    "stock": 6,
+    "stock": 4,
     "limit": 30,
     "start": "2026-12-12 20:00",
     "creator_id": "2c_aoyamauta"
@@ -17450,9 +17450,17 @@
   "2c_kumamotomari_188455": {
     "name": "隈本茉莉奈",
     "title": "【隈本茉莉奈】🌈虹コンワンマンありがとうマルシェ🌈",
-    "stock": 13,
+    "stock": 7,
     "limit": 30,
     "start": "2026-12-12 22:00",
+    "creator_id": "2c_kumamotomari"
+  },
+  "2c_kumamotomari_188535": {
+    "name": "隈本茉莉奈",
+    "title": "【隈本茉莉奈】🌈虹コンワンマンありがとうマルシェ🌈",
+    "stock": 7,
+    "limit": 7,
+    "start": "2026-12-14 00:49",
     "creator_id": "2c_kumamotomari"
   }
 }
