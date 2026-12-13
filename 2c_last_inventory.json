@@ -17410,7 +17410,7 @@
   "2c_obayashiyuik_188420": {
     "name": "尾林結花",
     "title": "【尾林結花】夢見心地カーニバルマルシェ",
-    "stock": 30,
+    "stock": 0,
     "limit": 30,
     "start": "2026-12-12 21:00",
     "creator_id": "2c_obayashiyuik"
@@ -17418,7 +17418,7 @@
   "2c_obayashiyuik_188421": {
     "name": "尾林結花",
     "title": "【尾林結花】ボイスマルシェ",
-    "stock": 20,
+    "stock": 2,
     "limit": 20,
     "start": "2026-12-12 21:30",
     "creator_id": "2c_obayashiyuik"
@@ -17426,7 +17426,7 @@
   "2c_aoyamauta_188422": {
     "name": "青山詩",
     "title": "【青山詩】ワンマンありがとうマルシェ",
-    "stock": 21,
+    "stock": 6,
     "limit": 30,
     "start": "2026-12-12 20:00",
     "creator_id": "2c_aoyamauta"
@@ -17434,7 +17434,7 @@
   "2c_tsudukishiy_188423": {
     "name": "都月しより",
     "title": "【都月しより】♡つづまるしぇ♡夢見心地カーニバル♡ありがとう",
-    "stock": 20,
+    "stock": 0,
     "limit": 20,
     "start": "2026-12-12 22:00",
     "creator_id": "2c_tsudukishiy"
@@ -17442,9 +17442,17 @@
   "2c_tsudukishiy_188424": {
     "name": "都月しより",
     "title": "【都月しより】♡つづまるしぇ♡ クリスマス🎄.*",
-    "stock": 10,
+    "stock": 0,
     "limit": 10,
     "start": "2026-12-12 22:10",
     "creator_id": "2c_tsudukishiy"
+  },
+  "2c_kumamotomari_188455": {
+    "name": "隈本茉莉奈",
+    "title": "【隈本茉莉奈】🌈虹コンワンマンありがとうマルシェ🌈",
+    "stock": 13,
+    "limit": 30,
+    "start": "2026-12-12 22:00",
+    "creator_id": "2c_kumamotomari"
   }
 }
