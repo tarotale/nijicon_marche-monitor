@@ -17566,5 +17566,53 @@
     "limit": 20,
     "start": "2026-12-27 21:30",
     "creator_id": "2c_aoyamauta"
+  },
+  "2c_kawabatayu_190811": {
+    "name": "川端優",
+    "title": "【川端優】生誕ありがとう♡わんわん♡マルシェ",
+    "stock": 50,
+    "limit": 50,
+    "start": "2026-12-30 21:00",
+    "creator_id": "2c_kawabatayu"
+  },
+  "2c_kawabatayu_190812": {
+    "name": "川端優",
+    "title": "【川端優】謹賀新年♡年賀マルシェ♡",
+    "stock": 20,
+    "limit": 20,
+    "start": "2026-12-30 22:00",
+    "creator_id": "2c_kawabatayu"
+  },
+  "2c_ishihamamei_190780": {
+    "name": "石浜芽衣",
+    "title": "【石浜芽衣】新年はまるしぇ♡年賀状ver🐏🎍",
+    "stock": 40,
+    "limit": 40,
+    "start": "2026-12-30 20:00",
+    "creator_id": "2c_ishihamamei"
+  },
+  "2c_obayashiyuik_190783": {
+    "name": "尾林結花",
+    "title": "【尾林結花】年賀状マルシェ",
+    "stock": 30,
+    "limit": 30,
+    "start": "2026-12-30 22:30",
+    "creator_id": "2c_obayashiyuik"
+  },
+  "2c_obayashiyuik_190784": {
+    "name": "尾林結花",
+    "title": "【尾林結花】2027年もよろしくねボイス",
+    "stock": 20,
+    "limit": 20,
+    "start": "2026-12-30 23:00",
+    "creator_id": "2c_obayashiyuik"
+  },
+  "2c_aoyamauta_190782": {
+    "name": "青山詩",
+    "title": "【青山詩】2026年ありがとうマルシェ",
+    "stock": 13,
+    "limit": 20,
+    "start": "2026-12-28 20:00",
+    "creator_id": "2c_aoyamauta"
   }
 }
